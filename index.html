@@ -1,1 +1,24 @@
-<h1>hello world</h1>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Number app</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 80px; }
+    #resultat { font-size: 64px; color: #2563eb; margin: 20px; }
+    button { font-size: 18px; padding: 10px 20px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Fatokhoma</h1>
+  <p id="resultat">?</p>
+  <button onclick="tirer()">Tirer un nombre</button>
+
+  <script>
+    function tirer() {
+      const n = Math.floor(Math.random() * 100) + 1;   // entre 1 et 100
+      document.getElementById("resultat").textContent = n;
+    }
+  </script>
+</body>
+</html>
